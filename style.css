@@ -1,0 +1,166 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #fff;
+    color: #333;
+}
+
+.topbar {
+    background: #212121;
+    padding: 8px 0;
+    color: #fff;
+    font-size: 14px;
+}
+
+.top-info {
+    width: 90%;
+    margin: auto;
+    display: flex;
+    justify-content: flex-start;
+    gap: 30px;
+}
+
+
+header {
+    width: 100%;
+    padding: 20px 0;
+    background: #fff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 90%;
+    margin: auto;
+}
+
+.logo {
+    font-size: 32px;
+    font-weight: bold;
+    color: #2b6fb0;
+
+}
+
+.logo span {
+    display: block;
+    font-size: 10px;
+    letter-spacing: 3px;
+    color: #555;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 22px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    font-size: 15px;
+    color: #333;
+    transition: 0.4s;
+}
+
+nav ul li a:hover,
+nav ul li a :active {
+    color: #2b6fb0;
+}
+
+.hero {
+    background-image: url(https://static.vecteezy.com/system/resources/thumbnails/004/576/192/small/close-up-mouse-and-keyboard-on-table-and-business-concept-free-photo.jpg);
+    height: 80vh;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.55);
+}
+
+.hero-content {
+    position: absolute;
+    color: #fff;
+    width: 50%;
+    margin-left: 80px;
+}
+
+.hero-content h1 {
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+
+.hero-content h1 span {
+    color: #2b6fb0;
+}
+
+.hero-content p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.buttons {
+    display: flex;
+    gap: 20px;
+}
+
+.btn {
+    background: #2b6fb0;
+    border: none;
+    padding: 12px 30px;
+    color: #fff;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.btn-outline {
+    padding: 12px 30px;
+    background: transparent;
+    border: 2px solid #2b6fb0;
+    color: #2b6fb0;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.btn:hover,
+.btn-outline:hover {
+    opacity: 0.8;
+}
+
+.features {
+    width: 90%;
+    margin: 60px auto;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.feature-box {
+    width: 33%;
+    background: #fff;
+}
+
+.feature-box h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.feature-box p {
+    font-size: 15px;
+    margin-bottom: 10px;
+    color: #555;
+}
+
+.feature-box a {
+    color: #2b6fb0;
+    font-size: 14px;
+    text-decoration: none;
+}
